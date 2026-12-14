@@ -1,0 +1,34 @@
+---
+title: "Research"
+toc: true
+---
+
+My research asks how food costs, diets and household circumstances shape nutrition outcomes in Ghana and West Africa, and how well the data we have can answer those questions. My interests are nutritional epidemiology, public health nutrition, food security and non-communicable diseases.
+
+## MPhil thesis (in progress)
+
+[MPhil Nutrition, University of Ghana · Jan 2025 – present]{.meta}
+
+My thesis studies child growth in Ghana using three rounds of UNICEF's Multiple Indicator Cluster Surveys (MICS 2006, 2011 and 2017/18), pooled into one dataset of about 19,500 children across the country's ten regions. The outcome is height-for-age, with weight-for-age and weight-for-height as supporting measures.
+
+The analysis addresses three questions:
+
+1. How has child height-for-age changed nationally over time, and do regional trends run in parallel or diverge?
+2. How do regions compare in baseline stunting, judged against WHO population-level prevalence thresholds?
+3. How well can machine-learning models (random forest, XGBoost) predict child height-for-age from non-anthropometric factors, compared with regression and GAM benchmarks, including when predicting for regions or survey rounds the model has not seen?
+
+**Methods:** two-level mixed models with age splines, empirical Bayes regional estimates with cluster-bootstrap confidence intervals, leave-one-region-out and leave-one-wave-out cross-validation, and TreeSHAP for interpretation.
+
+**Status:** analysis in progress. No results are reported here.
+
+## Field research
+
+I led the data collection team for the Pantang community field study in Accra (March 2025), covering household surveys and anthropometric and biochemical measurements in children under five and adults. Details are on the [Teaching](teaching.qmd) page.
+
+## Research planning
+
+As Data and Research Pillar Team Lead at the Ghana Plastic Recycling Initiative by Private Enterprises, I develop the data acquisition plan and annual research plan, run literature reviews and stakeholder engagement, prepare research budgets and oversee enumerator training. See [Experience](experience.qmd).
+
+## Publications and presentations
+
+My published paper, conference presentations and narrative reviews are listed on the [Publications](publications.qmd) page.

@@ -1,0 +1,78 @@
+---
+title: "Experience"
+toc: true
+---
+
+## Professional experience
+
+### Founder and Owner, Saive Research Consult
+
+[Sep 2025 – present]{.meta}
+
+- Help students and individuals develop defensible research: proposals, literature reviews, quantitative analysis and reporting
+- Provide technical assistance with questionnaire coding in KoboCollect, Google Forms and Microsoft Forms
+- Deliver data analysis training in R and SPSS
+
+### Nutritionist Intern
+
+[University of Ghana Medical Center (UGMC), Legon, Accra · 3 Aug – 14 Sep 2026]{.meta}
+
+- Assessed patient diet histories to identify intake patterns and dietary factors affecting disease biochemistry
+- Took anthropometric measurements to inform individualised dietary recommendations
+- Counselled patients on the role of diet in disease onset, progression and management
+- Documented patient history and care plans in the health management system
+
+### Laboratory Assistant Intern
+
+[Food Research Institute (FRI), Shiashie, Accra · 21 Sep – 29 Oct 2023]{.meta}
+
+- Extracted pesticide residues from fresh produce from eight regions of Ghana for GC-MS quantification
+- Quantified fat (Soxhlet) and protein (Kjeldahl), and analysed vitamin C, potassium, iodine and magnesium for product labelling
+- Prepared solutions and reagents for chemical analyses
+
+## Leadership
+
+### Student Representative, Alumni and Stakeholder Engagement Subcommittee
+
+[65th Anniversary Celebration, Department of Nutrition and Food Science · Aug 2026 – present]{.meta}
+
+- Develop and run an alumni and stakeholder engagement plan, including the alumni database
+- Coordinate invitations, newsletters and social media, and mobilise alumni for reunions, panels, mentoring and networking events
+- Engage industry, government, professional associations, NGOs and development partners, and seek sponsorship and in-kind support
+
+### Vice President, Nutrition and Food Science Students' Society (NFSSS)
+
+[University of Ghana · Jul 2023 – Sep 2024]{.meta}
+
+- Secured sponsorship for departmental week from Nestlé Ghana and Women for Sustainability Africa
+- Led committee heads across academic affairs, external affairs, welfare and organising
+- Helped establish a departmental alumni network of 700+ former students, including those abroad
+- Launched the Women's Commission (WoCOM) for women's development, empowerment and inclusion
+- Introduced the student laboratory identity card system and the Bio-Bout inter-residence quiz competition
+
+### External Affairs Committee Head, NFSSS
+
+[University of Ghana · Jul 2022 – Jul 2023]{.meta}
+
+- Maintained relationships with other departmental associations, industry and corporate partners
+- Managed external publicity for society events and trained committee members in corporate writing and communication
+
+## Volunteering
+
+### Data and Research Pillar Team Lead
+
+[Ghana Plastic Recycling Initiative by Private Enterprises · May 2026 – present]{.meta}
+
+- Develop the data acquisition plan and annual research plan
+- Conduct literature reviews and stakeholder engagement to inform research proposals
+- Prepare budgets for research activities
+- Oversee enumerator training and data quality during fieldwork
+
+## Honors and awards
+
+- **Ghana Education Trust Fund (GETFund):** tuition scholarship for the MPhil in Nutrition
+- **Nutrition and Food Science Students' Society:** Best Performing Executive, 2023/2024
+- **University of Ghana Student Representative Council:** Personality of the Week, 20 April 2024
+- **University of Ghana Student Financial Aid Office:** UG Sponsorship Scholarship, full tuition on merit and need, 2021–2024
+- **Ghana Plastic Recycling Initiative by Private Enterprises:** Hardest-working volunteer, March 2024
+- **Vice Chancellor's One-Student-One-Laptop initiative:** laptop awarded on need and merit, 2023

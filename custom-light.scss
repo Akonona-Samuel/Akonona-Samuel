@@ -1,0 +1,46 @@
+/*-- scss:defaults --*/
+$primary: #1f6f54;
+$link-color: #1f6f54;
+
+/*-- scss:rules --*/
+h2 {
+  margin-top: 2.2rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid #dee2e6;
+}
+
+h3 {
+  margin-top: 1.6rem;
+  margin-bottom: 0.1rem;
+  font-size: 1.15rem;
+}
+
+.meta {
+  display: block;
+  color: #6c757d;
+  font-size: 0.9rem;
+  margin-bottom: 0.4rem;
+}
+
+.cv-actions {
+  margin: 1rem 0 1.5rem;
+}
+
+.cv-frame {
+  width: 100%;
+  height: 80vh;
+  min-height: 520px;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+}
+
+table {
+  font-size: 0.95rem;
+}
+
+/* Phones handle embedded PDFs poorly: show only the download button */
+@media (max-width: 768px) {
+  .cv-embed {
+    display: none;
+  }
+}

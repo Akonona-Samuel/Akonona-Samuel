@@ -1,0 +1,54 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+  resources:
+    - assets/Samuel_Akonona_CV.pdf
+
+website:
+  title: "Samuel Akonona"
+  # Change this if your GitHub Pages address is different (see Settings > Pages)
+  site-url: https://akonona-samuel.github.io
+  description: "Nutrition researcher in Accra, Ghana. Nutritional epidemiology, public health nutrition, food security and non-communicable diseases."
+  open-graph: true
+  image: social-card.png
+  navbar:
+    background: primary
+    search: false
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Research
+        href: research.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: Experience
+        href: experience.qmd
+      - text: "Education & Skills"
+        href: training.qmd
+      - text: CV
+        href: cv.qmd
+    tools:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/akononasam558
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/Akonona-Samuel
+        aria-label: GitHub
+      - icon: envelope
+        href: mailto:akonona.sam@gmail.com
+        aria-label: Email
+  page-footer:
+    center: "© 2026 Samuel Akonona · Accra, Ghana"
+
+format:
+  html:
+    theme:
+      light: [flatly, custom-light.scss]
+      dark: [darkly, custom-dark.scss]
+    email-obfuscation: javascript
+    smooth-scroll: true
+    toc-title: "On this page"

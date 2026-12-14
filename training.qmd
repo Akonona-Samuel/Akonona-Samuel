@@ -1,0 +1,52 @@
+---
+title: "Education and Skills"
+toc: true
+---
+
+## Education
+
+| Years | Institution | Qualification |
+|---|---|---|
+| Jan 2025 – present | University of Ghana, Legon, Accra | MPhil Nutrition |
+| 2020 – 2024 | University of Ghana, Legon, Accra | BSc (Hons) Nutrition and Biochemistry |
+
+**Relevant coursework:** Nutritional Epidemiology; Community Nutrition, Nutritional Survey and Interventions; Diets and Diseases; Clinical Biochemistry; Nutritional Status Assessment; Community Assessment and Field Data Collection; Community Assessment and Field Data Analysis; Nutritional Advocacy.
+
+## Skills
+
+### Data science, statistics and machine learning
+
+- **R:** data cleaning, analysis and trajectory modelling (GBTM, tidyverse, lme4, glm, rstatix, lmerTest)
+- **Python:** exploratory data analysis and model fitting (pandas, seaborn, NumPy, matplotlib, scikit-learn), including regression, SVM, k-means clustering, decision trees, random forest and XGBoost
+
+### Dry laboratory
+
+- Next-generation sequencing: command-line programming (Ubuntu), workflow management with Nextflow and the ViralRecon pipeline
+- Protein structure modelling with UniProt and AlphaFold
+
+### Wet laboratory
+
+- Microscopy, spectrophotometry, centrifugation, bacterial culture
+- Biochemical characterisation of microorganisms; isolation and characterisation of acid phosphatase and plant pigment
+
+### Research and productivity
+
+- Questionnaire design: KoboToolbox, Google Forms, Microsoft Forms
+- Reference management: EndNote
+- Documents and spreadsheets: Microsoft Word, PowerPoint, Excel, Google Sheets
+- Teaching platforms: Canvas, Google Classroom
+- Meetings: Teams, Google Meet, Zoom
+
+## Training and certifications
+
+| Dates | Institution | Course |
+|---|---|---|
+| Apr – Aug 2026 | Matsuo-Iwasawa Laboratory, Graduate School of Engineering, The University of Tokyo | Fundamental theories and implementations of data science using Python |
+| Aug 2026 | Wellcome Sanger Institute, UK | [Bioinformatics for Biologists: An Introduction to Linux, Bash Scripting, and R](https://www.futurelearn.com/courses/linux-for-bioinformatics) |
+| Aug 2026 | Deeper Life Campus Fellowship, University of Ghana | Intermediate Data Science Course |
+| Apr 2026 | Wellcome Sanger Institute, UK | [Bioinformatics for Biologists: Analysing and Interpreting Genomics Datasets](https://www.futurelearn.com/courses/bioinformatics-for-biologists-analysing-and-interpreting-genomics-datasets) |
+| Mar 2026 | Rising Scholars | Introduction to Statistics in Research |
+| Oct – Dec 2025 | Aspire Institute, Cambridge, Massachusetts | Aspire Leaders Program |
+| Sep 2025 | EMBL-EBI (European Bioinformatics Institute) | Machine Learning in Drug Discovery |
+| Sep 2025 | EMBL-EBI (European Bioinformatics Institute) | Bioinformatics for the Terrified |
+| Sep 2025 | Udemy | Complete Python for Absolute Beginners |

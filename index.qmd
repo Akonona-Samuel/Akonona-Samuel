@@ -1,0 +1,43 @@
+---
+title: "Samuel Akonona"
+subtitle: "Nutrition researcher · MPhil Nutrition, University of Ghana"
+about:
+  template: trestles
+  # To add a photo: put profile.jpg in this folder and remove the # on the next line
+  # image: profile.jpg
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/akononasam558
+    - icon: github
+      text: GitHub
+      href: https://github.com/Akonona-Samuel
+    - icon: envelope
+      text: Email
+      href: mailto:akonona.sam@gmail.com
+---
+
+I am an MPhil Nutrition student at the University of Ghana and the founder of Saive Research Consult. My work is in nutritional epidemiology and public health nutrition, with a focus on food security, the cost of healthy diets and non-communicable diseases in West Africa. I analyse nutrition data with R and Python, and I teach research methods and data analysis to students.
+
+## Research interests
+
+Nutritional epidemiology · Public health nutrition · Food security · Non-communicable diseases
+
+## Currently
+
+- **MPhil Nutrition**, University of Ghana (Jan 2025 – present)
+- **Founder**, Saive Research Consult (Sep 2025 – present)
+- **Data and Research Pillar Team Lead**, Ghana Plastic Recycling Initiative by Private Enterprises (May 2026 – present)
+- **Student Representative**, Alumni and Stakeholder Engagement Subcommittee, 65th Anniversary of the Department of Nutrition and Food Science (Aug 2026 – present)
+
+## Highlights
+
+- **Science and Development Journal** (2026): first-author paper, *Cost and Affordability of Healthy Diets in West Africa* ([details](publications.qmd))
+- **4th Biennial Science and Development Conference** (June 2025): oral presentation
+- **University of Ghana** (2026): trained 30+ students in R for data analysis ([details](teaching.qmd))
+- **Pantang field study, Accra** (March 2025): trained 150+ students and supervised data collection from 400+ households ([details](teaching.qmd))
+- **Ghana Education Trust Fund (GETFund)**: tuition scholarship for the MPhil in Nutrition
+
+## Get in touch
+
+Based in Accra, Ghana. Email [akonona.sam@gmail.com](mailto:akonona.sam@gmail.com), or connect on [LinkedIn](https://www.linkedin.com/in/akononasam558).

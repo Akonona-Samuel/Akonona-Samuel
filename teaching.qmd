@@ -1,0 +1,55 @@
+---
+title: "Teaching and Supervision"
+toc: true
+---
+
+## Teaching and research assistant roles
+
+### Teaching and Research Assistant
+
+[Department of Nutrition and Food Science, University of Ghana · Sep 2024 – Sep 2025]{.meta}
+
+- Guided undergraduates through proposal writing, data collection and analysis for their final-year research projects
+- Trained final-year students in literature review methods and the ethical use of AI in research
+- Reviewed manuscripts and graduate theses for formatting, consistency and language
+- Set up and supervised laboratory sessions, and handled examinations, attendance and grading
+
+### Teaching Assistant
+
+[New York University, Accra campus · Sep 2024 – Sep 2025]{.meta}
+
+- Supported course delivery for visiting U.S. students, including lecture-hall logistics and attendance
+- Guided students and ensured their safety during field visits to Ghanaian open markets, farms and communities
+
+### Lead Teaching Assistant, Pantang-Accra Field Data Collection
+
+[University of Ghana · 3–7 March 2025]{.meta}
+
+- Trained 150+ final-year students in questionnaire design and data collection with KoboToolbox
+- Supervised data collection from 400+ households in the Pantang community over two days
+- Supervised anthropometric and biochemical data collection from 190 children under five and 205 adults
+- Coordinated transport for students and equipment, and equipment preparation with faculty, lab technicians and department administration
+
+## Training and workshops
+
+### R for Data Analysis Training (volunteer)
+
+[University of Ghana · 6 May – 22 June 2026]{.meta}
+
+- Trained 30+ students in data analysis with R to build their capacity for final-year research
+- Designed the beginner-friendly course outline used for the tutorials
+- Taught AI-assisted R coding and debugging for accurate, objective-driven analysis
+- Provided feedback and follow-up resources
+
+### Saive Research Consult
+
+I also deliver data analysis training in R and SPSS for students and individuals through my consultancy. See [Experience](experience.qmd).
+
+## Supervised undergraduate research
+
+Final-year projects I supported as a teaching and research assistant:
+
+- The microbial ecology of African grapes during fermentation
+- Determinants of cardiovascular disease risk factors among market women in Sekondi-Takoradi Metropolis
+- Infant feeding practices and their impact on growth, health and developmental milestones in children aged two years and below attending clinical services at Korle Bu Teaching Hospital
+- Association between nutritional status and academic performance among children in classes 4–6 in two basic schools in the Ayawaso West Municipality
