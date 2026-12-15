@@ -9,7 +9,7 @@ project:
 website:
   title: "Samuel Akonona"
   # Change this if your GitHub Pages address is different (see Settings > Pages)
-  site-url: https://akonona-samuel.github.io
+  site-url: https://akonona-samuel.github.io/Akonona-Samuel
   description: "Nutrition researcher in Accra, Ghana. Nutritional epidemiology, public health nutrition, food security and non-communicable diseases."
   open-graph: true
   image: social-card.png
