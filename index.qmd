@@ -3,8 +3,10 @@ title: "Samuel Akonona"
 subtitle: "Nutrition researcher · MPhil Nutrition, University of Ghana"
 about:
   template: trestles
-  # To add a photo: put profile.jpg in this folder and remove the # on the next line
-  # image: profile.jpg
+  image: profile.jpg
+  image-shape: round
+  image-width: 14em
+  image-alt: "Samuel Akonona"
   links:
     - icon: linkedin
       text: LinkedIn

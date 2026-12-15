@@ -3,32 +3,42 @@ title: "Research"
 toc: true
 ---
 
-My research asks how food costs, diets and household circumstances shape nutrition outcomes in Ghana and West Africa, and how well the data we have can answer those questions. My interests are nutritional epidemiology, public health nutrition, food security and non-communicable diseases.
+My research asks how food costs, diets and household circumstances shape nutrition outcomes in Ghana and West Africa. My interests are nutritional epidemiology, public health nutrition, food security and non-communicable diseases.
 
 ## MPhil thesis (in progress)
 
+**Identifying Children at Risk of Composite Anthropometric Failure in Ghana: Development and Spatial-Temporal Transportability of Non-Anthropometric Machine Learning Models Using MICS and GDHS Data**
+
 [MPhil Nutrition, University of Ghana · Jan 2025 – present]{.meta}
 
-My thesis studies child growth in Ghana using three rounds of UNICEF's Multiple Indicator Cluster Surveys (MICS 2006, 2011 and 2017/18), pooled into one dataset of about 19,500 children across the country's ten regions. The outcome is height-for-age, with weight-for-age and weight-for-height as supporting measures.
+Routine growth monitoring reaches children mainly through clinics, and attendance falls after infancy, when growth faltering peaks. My thesis develops models that use household, maternal and community information, with no physical measurements, to flag children at risk of composite anthropometric failure (stunting, wasting or underweight, alone or in combination). The aim is to help target outreach to children that clinics are not reaching.
 
-The analysis addresses three questions:
+The models are built on three rounds of Ghana's Multiple Indicator Cluster Survey (2006, 2011, 2017/18) and tested on two Demographic and Health Surveys (2014, 2022) held out for validation. The central question is transportability: do the models stay accurate and well calibrated across Ghana's regions, across survey rounds and across survey platforms? Machine-learning models are compared with penalised regression.
 
-1. How has child height-for-age changed nationally over time, and do regional trends run in parallel or diverge?
-2. How do regions compare in baseline stunting, judged against WHO population-level prevalence thresholds?
-3. How well can machine-learning models (random forest, XGBoost) predict child height-for-age from non-anthropometric factors, compared with regression and GAM benchmarks, including when predicting for regions or survey rounds the model has not seen?
+The thesis aims to provide:
 
-**Methods:** two-level mixed models with age splines, empirical Bayes regional estimates with cluster-bootstrap confidence intervals, leave-one-region-out and leave-one-wave-out cross-validation, and TreeSHAP for interpretation.
+- a validated benchmark for measurement-free screening for concurrent undernutrition
+- evidence on how far such models hold across regions, survey rounds and platforms, and whether recalibration helps
+- an indication of which household and maternal risk markers stay stable across space and time
 
-**Status:** analysis in progress. No results are reported here.
+**Status:** in progress. No results are reported here.
+
+## Published research
+
+**Cost and Affordability of Healthy Diets in West Africa: Implications for Nutrition Outcomes and Well-Being.** *Science and Development Journal*, 2026.
+
+Using Global Nutrition Report and FAOSTAT data from 2010 to 2023, we examined what a healthy diet costs across West African countries and what that means for nutrition and public health. A healthy diet cost more than $3.00 (PPP) per person per day in every country, and about 60% of people in the region could not afford one. [Read the paper](https://journals.ug.edu.gh/index.php/sdj/article/view/5273).
 
 ## Field research
 
-I led the data collection team for the Pantang community field study in Accra (March 2025), covering household surveys and anthropometric and biochemical measurements in children under five and adults. Details are on the [Teaching](teaching.qmd) page.
+### Consumer research, Multipro Ghana Ltd (Oct – Nov 2025)
 
-## Research planning
+Field researcher for the Minimie Atsomo brand. I surveyed 100+ provision shops across four communities and four markets on sales and consumer perception, surveyed University of Ghana students on their perception of the product, and presented weekly research updates to senior management. See [Experience](experience.qmd).
 
-As Data and Research Pillar Team Lead at the Ghana Plastic Recycling Initiative by Private Enterprises, I develop the data acquisition plan and annual research plan, run literature reviews and stakeholder engagement, prepare research budgets and oversee enumerator training. See [Experience](experience.qmd).
+### Pantang community field study, Accra (March 2025)
+
+Lead teaching assistant for a field study with 400+ households, including anthropometric and biochemical measurements in children under five and adults. See [Teaching](teaching.qmd).
 
 ## Publications and presentations
 
-My published paper, conference presentations and narrative reviews are listed on the [Publications](publications.qmd) page.
+All outputs, including conference presentations and narrative reviews, are on the [Publications](publications.qmd) page.
