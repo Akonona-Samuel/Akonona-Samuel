@@ -19,10 +19,7 @@ Narrative reviews written during my studies:
 1. Enhancing the bioavailability of phytochemicals: The role of the gut microbiome.
 2. Biomarkers of overweight and obesity: The biochemical implications and clinical relevance.
 
-<!--
-ADD LATER (remove this comment when you have the links):
 ## Research profiles
-ORCID: https://orcid.org/XXXX-XXXX-XXXX-XXXX
-Google Scholar: https://scholar.google.com/citations?user=XXXX
-Zenodo: https://zenodo.org/...
--->
+
+- ORCID: [0009-0001-7171-6650](https://orcid.org/0009-0001-7171-6650)
+- Google Scholar: [Samuel Akonona](https://scholar.google.com/citations?user=UR-RG7kAAAAJ)

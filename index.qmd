@@ -14,6 +14,12 @@ about:
     - icon: github
       text: GitHub
       href: https://github.com/Akonona-Samuel
+    - icon: person-badge
+      text: ORCID
+      href: https://orcid.org/0009-0001-7171-6650
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=UR-RG7kAAAAJ
     - icon: envelope
       text: Email
       href: mailto:akonona.sam@gmail.com
@@ -42,4 +48,4 @@ Nutritional epidemiology · Public health nutrition · Food security · Non-comm
 
 ## Get in touch
 
-Based in Accra, Ghana. Email [akonona.sam@gmail.com](mailto:akonona.sam@gmail.com), or connect on [LinkedIn](https://www.linkedin.com/in/akononasam558).
+Based in Accra, Ghana. Email [akonona.sam@gmail.com](mailto:akonona.sam@gmail.com), or connect on [LinkedIn](https://www.linkedin.com/in/akononasam558). My research profiles: [ORCID](https://orcid.org/0009-0001-7171-6650) · [Google Scholar](https://scholar.google.com/citations?user=UR-RG7kAAAAJ).

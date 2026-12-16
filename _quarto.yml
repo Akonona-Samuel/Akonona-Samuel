@@ -27,10 +27,14 @@ website:
         href: teaching.qmd
       - text: Experience
         href: experience.qmd
-      - text: "Education & Skills"
-        href: training.qmd
-      - text: CV
-        href: cv.qmd
+      - text: More
+        menu:
+          - text: "Education & Skills"
+            href: training.qmd
+          - text: Interests
+            href: interests.qmd
+          - text: CV
+            href: cv.qmd
     tools:
       - icon: linkedin
         href: https://www.linkedin.com/in/akononasam558
