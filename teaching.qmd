@@ -3,7 +3,7 @@ title: "Teaching and Supervision"
 toc: true
 ---
 
-## Teaching and research assistant roles
+## Teaching and Research Assistant Roles
 
 ### Teaching and Research Assistant
 
@@ -30,9 +30,9 @@ toc: true
 - Supervised anthropometric and biochemical data collection from 190 children under five and 205 adults
 - Coordinated transport for students and equipment, and equipment preparation with faculty, lab technicians and department administration
 
-## Training and workshops
+## Training and Workshops
 
-### R for Data Analysis Training (volunteer)
+### R for Data Analysis Training (Volunteer)
 
 [University of Ghana · 6 May – 22 June 2026]{.meta}
 
@@ -41,11 +41,36 @@ toc: true
 - Taught AI-assisted R coding and debugging for accurate, objective-driven analysis
 - Provided feedback and follow-up resources
 
+**How the six weeks ran**
+
+1. **Week 1:** variables, data types, vectors, loading a first real dataset, and getting to know RStudio.
+2. **Week 2:** the Tidyverse: filtering, grouping and summarising to explore and manipulate data.
+3. **Week 3:** data visualisation with ggplot2: bar charts, histograms, scatter plots and line charts.
+4. **Week 4:** from description to inference: t-tests, ANOVA, chi-square and linear regression, including forming hypotheses and interpreting results.
+5. **Week 5:** reproducible reports in R Markdown, plus AI-assisted coding with the gander package.
+6. **Week 6:** capstone presentations on real datasets and research questions.
+
+Five outstanding students presented capstone projects: Derrick Amoako, Beatrice Acheampong, Jennifer Mlay, Vanessa Naa Koowah Mensah and Oswald Nyamedor. Topics included dietary habits and nutritional status in an urban Ghanaian community, risk factors for hypertension among outpatients, haematological profile and lifestyle factors among university students, and physical activity, body composition and metabolic health.
+
+::: {layout-ncol=2}
+![Chi-square test of anaemia status by sex](assets/teaching/chisq-anaemia.png){fig-alt="Bar chart of anaemia status by sex with chi-square result"}
+
+![Linear regression of BMI on caloric intake](assets/teaching/regression-bmi.png){fig-alt="Scatter plot of caloric intake against BMI with regression results table"}
+
+![ggplot2 code and the boxplots it produced](assets/teaching/ggplot-boxplots.png){fig-alt="R code and boxplots of BMI, waist and body fat by sex"}
+
+![Systolic blood pressure against age, with a fitted line](assets/teaching/bp-age.png){fig-alt="Scatter plot of systolic blood pressure against age"}
+:::
+
+*Selected outputs from student capstone projects, shared with their consent.*
+
+My takeaway: teaching what you know challenges you to become better.
+
 ### Saive Research Consult
 
 I also deliver data analysis training in R and SPSS for students and individuals through my consultancy. See [Experience](experience.qmd).
 
-## Supervised undergraduate research
+## Supervised Undergraduate Research
 
 Final-year projects I supported as a teaching and research assistant:
 

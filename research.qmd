@@ -3,9 +3,9 @@ title: "Research"
 toc: true
 ---
 
-My research asks how food costs, diets and household circumstances shape nutrition outcomes in Ghana and West Africa. My interests are nutritional epidemiology, public health nutrition, food security and non-communicable diseases.
+My research asks how food costs, diets and household circumstances shape nutrition outcomes in Ghana and West Africa. My interests are nutritional epidemiology, public health nutrition, food security, non-communicable diseases and the application of machine learning to nutrition data.
 
-## MPhil thesis (in progress)
+## MPhil Thesis (In Progress)
 
 **Identifying Children at Risk of Composite Anthropometric Failure in Ghana: Development and Spatial-Temporal Transportability of Non-Anthropometric Machine Learning Models Using MICS and GDHS Data**
 
@@ -23,22 +23,22 @@ The thesis aims to provide:
 
 **Status:** in progress. No results are reported here.
 
-## Published research
+## Published Research
 
 **Cost and Affordability of Healthy Diets in West Africa: Implications for Nutrition Outcomes and Well-Being.** *Science and Development Journal*, 2026.
 
 Using Global Nutrition Report and FAOSTAT data from 2010 to 2023, we examined what a healthy diet costs across West African countries and what that means for nutrition and public health. A healthy diet cost more than $3.00 (PPP) per person per day in every country, and about 60% of people in the region could not afford one. [Read the paper](https://journals.ug.edu.gh/index.php/sdj/article/view/5273).
 
-## Field research
+## Field Research
 
-### Consumer research, Multipro Ghana Ltd (Oct – Nov 2025)
+### Consumer Research, Multipro Ghana Ltd (Oct – Nov 2025)
 
 Field researcher for the Minimie Atsomo brand. I surveyed 100+ provision shops across four communities and four markets on sales and consumer perception, surveyed University of Ghana students on their perception of the product, and presented weekly research updates to senior management. See [Experience](experience.qmd).
 
-### Pantang community field study, Accra (March 2025)
+### Pantang Community Field Study, Accra (March 2025)
 
 Lead teaching assistant for a field study with 400+ households, including anthropometric and biochemical measurements in children under five and adults. See [Teaching](teaching.qmd).
 
-## Publications and presentations
+## Publications and Presentations
 
 All outputs, including conference presentations and narrative reviews, are on the [Publications](publications.qmd) page.

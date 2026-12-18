@@ -55,4 +55,5 @@ format:
       dark: [darkly, custom-dark.scss]
     email-obfuscation: javascript
     smooth-scroll: true
-    toc-title: "On this page"
+    lightbox: true
+    toc-title: "On This Page"

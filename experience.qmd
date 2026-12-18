@@ -3,7 +3,7 @@ title: "Experience"
 toc: true
 ---
 
-## Professional experience
+## Professional Experience
 
 ### Founder and Owner, Saive Research Consult
 
@@ -77,7 +77,7 @@ toc: true
 - Prepare budgets for research activities
 - Oversee enumerator training and data quality during fieldwork
 
-## Honors and awards
+## Honors and Awards
 
 - **Ghana Education Trust Fund (GETFund):** tuition scholarship for the MPhil in Nutrition
 - **Nutrition and Food Science Students' Society:** Best Performing Executive, 2023/2024

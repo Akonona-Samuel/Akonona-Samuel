@@ -25,11 +25,11 @@ about:
       href: mailto:akonona.sam@gmail.com
 ---
 
-I am an MPhil Nutrition student at the University of Ghana and the founder of Saive Research Consult. My work is in nutritional epidemiology and public health nutrition, with a focus on food security, the cost of healthy diets and non-communicable diseases in West Africa. I analyse nutrition data with R and Python, and I teach research methods and data analysis to students.
+I am an MPhil Nutrition candidate at the University of Ghana and the founder of Saive Research Consult. My work is in nutritional epidemiology and public health nutrition, with a focus on food security, the cost of healthy diets and non-communicable diseases in West Africa. I analyse nutrition data with R and Python, and I teach research methods, statistics and data analysis.
 
-## Research interests
+## Research Interests
 
-Nutritional epidemiology · Public health nutrition · Food security · Non-communicable diseases
+Nutritional epidemiology · Public health nutrition · Food security · Non-communicable diseases · Machine learning applications to nutrition data
 
 ## Currently
 
@@ -46,6 +46,6 @@ Nutritional epidemiology · Public health nutrition · Food security · Non-comm
 - **Pantang field study, Accra** (March 2025): trained 150+ students and supervised data collection from 400+ households ([details](teaching.qmd))
 - **Ghana Education Trust Fund (GETFund)**: tuition scholarship for the MPhil in Nutrition
 
-## Get in touch
+## Get in Touch
 
 Based in Accra, Ghana. Email [akonona.sam@gmail.com](mailto:akonona.sam@gmail.com), or connect on [LinkedIn](https://www.linkedin.com/in/akononasam558). My research profiles: [ORCID](https://orcid.org/0009-0001-7171-6650) · [Google Scholar](https://scholar.google.com/citations?user=UR-RG7kAAAAJ).

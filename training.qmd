@@ -14,22 +14,22 @@ toc: true
 
 ## Skills
 
-### Data science, statistics and machine learning
+### Data Science, Statistics and Machine Learning
 
 - **R:** data cleaning, analysis and trajectory modelling (GBTM, tidyverse, lme4, glm, rstatix, lmerTest)
 - **Python:** exploratory data analysis and model fitting (pandas, seaborn, NumPy, matplotlib, scikit-learn), including regression, SVM, k-means clustering, decision trees, random forest and XGBoost
 
-### Dry laboratory
+### Dry Laboratory
 
 - Next-generation sequencing: command-line programming (Ubuntu), workflow management with Nextflow and the ViralRecon pipeline
 - Protein structure modelling with UniProt and AlphaFold
 
-### Wet laboratory
+### Wet Laboratory
 
 - Microscopy, spectrophotometry, centrifugation, bacterial culture
 - Biochemical characterisation of microorganisms; isolation and characterisation of acid phosphatase and plant pigment
 
-### Research and productivity
+### Research and Productivity
 
 - Questionnaire design: KoboToolbox, Google Forms, Microsoft Forms
 - Reference management: EndNote
@@ -37,7 +37,7 @@ toc: true
 - Teaching platforms: Canvas, Google Classroom
 - Meetings: Teams, Google Meet, Zoom
 
-## Training and certifications
+## Training and Certifications
 
 | Dates | Institution | Course |
 |---|---|---|
