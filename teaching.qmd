@@ -30,9 +30,7 @@ toc: true
 - Supervised anthropometric and biochemical data collection from 190 children under five and 205 adults
 - Coordinated transport for students and equipment, and equipment preparation with faculty, lab technicians and department administration
 
-## Training and Workshops
-
-### R for Data Analysis Training (Volunteer)
+## R for Data Analysis Training (Volunteer)
 
 [University of Ghana · 6 May – 22 June 2026]{.meta}
 
@@ -62,13 +60,9 @@ Five outstanding students presented capstone projects: Derrick Amoako, Beatrice 
 ![Systolic blood pressure against age, with a fitted line](assets/teaching/bp-age.png){fig-alt="Scatter plot of systolic blood pressure against age"}
 :::
 
-*Selected outputs from student capstone projects, shared with their consent.*
+*Selected outputs from student capstone projects.*
 
 My takeaway: teaching what you know challenges you to become better.
-
-### Saive Research Consult
-
-I also deliver data analysis training in R and SPSS for students and individuals through my consultancy. See [Experience](experience.qmd).
 
 ## Supervised Undergraduate Research
 
