@@ -54,6 +54,9 @@ format:
       light: [flatly, custom-light.scss]
       dark: [darkly, custom-dark.scss]
     email-obfuscation: javascript
+    include-in-header:
+      - text: |
+          <script data-goatcounter="https://samuelakonona.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
     smooth-scroll: true
     lightbox: true
     toc-title: "On This Page"
