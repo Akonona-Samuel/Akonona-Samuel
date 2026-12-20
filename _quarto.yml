@@ -5,6 +5,7 @@ project:
     - "*.qmd"
   resources:
     - assets/Samuel_Akonona_CV.pdf
+    - flair.js
 
 website:
   title: "Samuel Akonona"
@@ -59,6 +60,8 @@ format:
           <script data-goatcounter="https://samuelakonona.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
     smooth-scroll: true
     css: flair.css
-    include-after-body: flair.html
+    include-after-body:
+      - text: |
+          <script src="flair.js"></script>
     lightbox: true
     toc-title: "On This Page"
