@@ -17,7 +17,7 @@ One question guided the discussions: *how do we, as researchers, ensure that our
 The gathering closed on 29 October with an excursion to Cape Coast and Elmina.
 
 ::: {layout-ncol=3}
-![At the conference. Photo: ORTARChI](assets/events/ortarchi-2026-conference.jpg){fig-alt="Samuel Akonona seated in the conference auditorium"}
+![At the conference](assets/events/ortarchi-2026-conference.jpg){fig-alt="Samuel Akonona seated in the conference auditorium"}
 
 ![Excursion, 29 October](assets/events/ortarchi-2026-seaside.jpg){fig-alt="Samuel Akonona seated on a sea wall facing the camera"}
 

@@ -27,9 +27,20 @@ about:
 
 I am an MPhil Nutrition candidate at the University of Ghana and the founder of Saive Research Consult. My work is in nutritional epidemiology and public health nutrition, with a focus on food security, the cost of healthy diets and non-communicable diseases in West Africa. I analyse nutrition data with R and Python, and I teach research methods, statistics and data analysis.
 
+```{=html}
+<p class="exploring"><span class="label">Currently exploring:</span> <span class="typed" data-words="the cost of healthy diets|child undernutrition|machine learning for nutrition data|teaching data analysis with R">the cost of healthy diets</span><span class="caret"></span></p>
+
+<div class="stats">
+  <div class="stat"><span class="num" data-count="400" data-suffix="+">400+</span><span class="lbl">households in field data collection</span></div>
+  <div class="stat"><span class="num" data-count="150" data-suffix="+">150+</span><span class="lbl">students trained in field data collection</span></div>
+  <div class="stat"><span class="num" data-count="30" data-suffix="+">30+</span><span class="lbl">students trained in R</span></div>
+  <div class="stat"><span class="num" data-count="100" data-suffix="+">100+</span><span class="lbl">provision shops in consumer research</span></div>
+</div>
+```
+
 ## Research Interests
 
-Nutritional epidemiology · Public health nutrition · Food security · Non-communicable diseases · Machine learning applications to nutrition data
+[Nutritional epidemiology]{.chip} [Public health nutrition]{.chip} [Food security]{.chip} [Non-communicable diseases]{.chip} [Machine learning applications to nutrition data]{.chip}
 
 ## Currently
 
@@ -49,3 +60,12 @@ Nutritional epidemiology · Public health nutrition · Food security · Non-comm
 ## Get in Touch
 
 Based in Accra, Ghana. Email [akonona.sam@gmail.com](mailto:akonona.sam@gmail.com), or connect on [LinkedIn](https://www.linkedin.com/in/akononasam558). My research profiles: [ORCID](https://orcid.org/0009-0001-7171-6650) · [Google Scholar](https://scholar.google.com/citations?user=UR-RG7kAAAAJ).
+
+```{=html}
+<div class="side-gallery" aria-label="Photos">
+  <figure data-caption=""><img src="assets/gallery/portrait.jpg" alt="Portrait of Samuel Akonona" loading="lazy"></figure>
+  <figure data-caption="ORTARChI Annual Gathering, 2026"><img src="assets/gallery/conference.jpg" alt="Samuel Akonona at the ORTARChI Annual Gathering" loading="lazy"></figure>
+  <figure data-caption="Excursion to Cape Coast, 2026"><img src="assets/gallery/seaside.jpg" alt="Samuel Akonona by the sea" loading="lazy"></figure>
+  <figure data-caption="Along the coast, 2026"><img src="assets/gallery/rocks.jpg" alt="Samuel Akonona on coastal rocks" loading="lazy"></figure>
+</div>
+```
