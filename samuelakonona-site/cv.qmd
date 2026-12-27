@@ -1,0 +1,15 @@
+---
+title: "CV"
+---
+
+Last updated December 2026.
+
+::: {.cv-actions}
+[Download CV (PDF)](assets/Samuel_Akonona_CV.pdf){.btn .btn-primary .btn-lg download="Samuel_Akonona_CV.pdf"}
+:::
+
+::: {.cv-embed}
+<object class="cv-frame" data="assets/Samuel_Akonona_CV.pdf" type="application/pdf" aria-label="Samuel Akonona CV">
+<p>Your browser can't show the PDF here. Use the download button above.</p>
+</object>
+:::

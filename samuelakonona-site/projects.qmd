@@ -1,0 +1,17 @@
+---
+title: "Projects"
+---
+
+Independent and academic analysis projects, with code and reports where available.
+
+::: {.project-card}
+### [Ultra-Processed Diets and Energy Intake](ultra-processed-diets.qmd)
+
+[Independent secondary analysis · 2026]{.meta}
+
+Reanalysis of a randomised crossover feeding trial, estimating the mean within-participant difference in energy intake and how consistently intake was higher on the ultra-processed diet. Includes sensitivity analyses and verification against published results.
+
+[Python]{.chip} [Statistics]{.chip} [Reproducible research]{.chip} [Crossover trials]{.chip}
+
+[Read more](ultra-processed-diets.qmd) · [Report (PDF)](assets/projects/Ultra_Processed_Diets_Project_Report.pdf) · [Code](https://github.com/Akonona-Samuel/ultra-processed-diets)
+:::

@@ -1,0 +1,10 @@
+/.quarto/
+/_site/
+/_freeze/
+*.html
+!assets/**/*.html
+.Rproj.user
+.Rhistory
+.DS_Store
+
+**/*.quarto_ipynb
