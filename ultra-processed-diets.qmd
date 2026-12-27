@@ -1,0 +1,53 @@
+---
+title: "Ultra-Processed Diets and Energy Intake"
+subtitle: "Magnitude and consistency of within-participant differences in a randomised crossover feeding trial"
+---
+
+[Independent secondary analysis · Python · 2026]{.meta}
+
+[Project report (PDF)](assets/projects/Ultra_Processed_Diets_Project_Report.pdf){.btn .btn-primary .btn-sm} [Supplementary material (PDF)](assets/projects/Ultra_Processed_Diets_Supplementary_Material.pdf){.btn .btn-outline-primary .btn-sm} [Code repository](https://github.com/Akonona-Samuel/ultra-processed-diets){.btn .btn-outline-primary .btn-sm} [Archived code (DOI)](https://doi.org/10.5281/zenodo.25699989){.btn .btn-outline-primary .btn-sm}
+
+## Summary
+
+This project reanalyses the publicly released daily intake records of a randomised, open-label inpatient crossover feeding trial (NCT03407053; Hall et al., 2019). Twenty adults ate an ultra-processed diet and an unprocessed diet ad libitum for 14 days each. Alongside the mean difference in energy intake, the analysis examines how consistently intake was higher on the ultra-processed diet within each participant, since similar mean increases can arise from different patterns of daily intake. The analysis was not preregistered.
+
+## Data
+
+The source was Update 2 of the public trial archive on the Open Science Framework (Hall, 2021). The analytic cohort comprised 20 participants (ten women and ten men, aged 21 to 43 years) and 560 participant-days. Daily intake totals were reconciled with 2,240 meal-level records, with a maximum absolute difference of 0.05 kcal. No participant-level data are redistributed; the code downloads the archive and verifies it against a recorded hash.
+
+## Analysis Plan
+
+1. **Data checks.** Completeness, duplicate records, agreement between recorded diet and assigned sequence, and timing of the diet switch.
+2. **Primary analysis.** Mean within-participant difference in daily energy intake (ultra-processed minus unprocessed), with a paired *t* test, a 95% confidence interval and leave-one-participant-out estimates.
+3. **Exploratory analysis.** For each participant, the proportion of the 196 cross-diet day pairs in which intake was higher on the ultra-processed day, adapted from the probability of superiority (Vargha and Delaney, 2000). A bootstrap that resamples participants within dietary sequence (10,000 replicates, fixed seed) quantified uncertainty.
+4. **Sensitivity analyses.** Exclusion of each participant's highest-intake day, restriction to the final week, reproduction of the time window in the archived SAS program, a fixed-effects model adjusting for chronological period, sequence-specific contrasts, and a first-period-only comparison.
+5. **Verification.** Comparison with the published results and the trial registry entry.
+
+## Main Findings
+
+| Measure | Estimate |
+|:--|:--|
+| Mean daily intake, ultra-processed vs unprocessed | 2,978.3 vs 2,470.5 kcal/day |
+| Mean paired difference (n = 20) | 507.7 kcal/day (95% CI 286.4 to 729.0) |
+| Participants with higher mean intake on the ultra-processed diet | 17 of 20 |
+| Day pairs with higher intake on the ultra-processed day | 78.1% (95% bootstrap interval 68.8% to 86.8%) |
+| Highest-intake day excluded from each diet | 504.5 kcal/day |
+| Final seven days of each diet | 459.0 kcal/day |
+| Adjusted for chronological period | 507.7 kcal/day |
+| First period only (10 vs 10 participants) | 681.5 kcal/day (95% CI −164.6 to 1,527.6) |
+
+The mean difference reproduced the published estimate of 508 kcal/day to the reported precision. Two participants with similar mean increases (about 361 kcal/day) differed in how often their intake was higher on the ultra-processed diet (91.3% and 65.8% of day pairs).
+
+![Figure 1. Mean daily intake on each diet and within-participant differences](assets/projects/upf-figure-1.png){fig-alt="Dot plot of mean daily intake per participant on each diet and bar chart of paired differences"}
+
+![Figure 2. Magnitude of the difference and frequency of higher intake within participants](assets/projects/upf-figure-2.png){fig-alt="Scatter plot of mean difference against percentage of higher-intake day pairs, with day-pair grids for two participants"}
+
+## Limitations
+
+The trial was open-label, had no washout between diets and gave each participant one period per diet. The sample was small, and the bootstrap interval is approximate and conditional on the observed days. The comparison is between two complete menus, so processing cannot be separated from differences in energy density, texture or nutrient composition. The reanalysis was not preregistered.
+
+## Reproducibility
+
+The analysis uses Python (pandas, NumPy, SciPy and Matplotlib) in four notebooks that a single script runs in sequence. Package versions are pinned, the random seed is fixed, and a manually triggered GitHub Actions workflow repeats the run. Code is released under the MIT Licence, and text and figures under CC BY 4.0. The code is archived on Zenodo (DOI: [10.5281/zenodo.25699989](https://doi.org/10.5281/zenodo.25699989)). [View the repository](https://github.com/Akonona-Samuel/ultra-processed-diets).
+
+*Data: Hall, K. D. (2021), Open Science Framework, [osf.io/rx6vm](https://osf.io/rx6vm/). Trial publication: Hall et al. (2019), Cell Metabolism, 30(1), 67–77.*

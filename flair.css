@@ -49,3 +49,19 @@ html.js-flair .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.side-gallery figure{transition:none}}
 
 .side-gallery .sg-cap:empty{display:none}
+
+/* Project card */
+.project-card{padding:1.1rem 1.3rem;margin:1.2rem 0;border-radius:.7rem;border:1px solid color-mix(in srgb,var(--bs-primary) 30%,transparent);background:color-mix(in srgb,var(--bs-primary) 5%,transparent);transition:transform .25s ease,box-shadow .25s ease}
+.project-card:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.project-card h3{margin-top:0}
+
+/* Page transition: short crossfade between pages (browsers without support navigate normally) */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:.15s ease both vt-fade-out}
+::view-transition-new(root){animation:.2s ease both vt-fade-in}
+@keyframes vt-fade-out{to{opacity:0}}
+@keyframes vt-fade-in{from{opacity:0}}
+#quarto-header{view-transition-name:site-header}
+@media (prefers-reduced-motion:reduce){
+  ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}
+}
