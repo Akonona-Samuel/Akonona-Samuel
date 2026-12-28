@@ -1,0 +1,57 @@
+---
+title: "Telecom Churn Prediction"
+subtitle: "A proof of concept for risk-based customer retention"
+---
+
+[Capstone project · Python · 2026]{.meta}
+
+[Slide deck (PDF)](assets/projects/Telecom_Churn_Retention_Deck.pdf){.btn .btn-primary .btn-sm} [Code repository](https://github.com/Akonona-Samuel/telecom-churn-prediction){.btn .btn-outline-primary .btn-sm}
+
+## Summary
+
+This project builds a customer-level churn model for an anonymised telecom dataset of 100,000 customers and translates the model's ranking into an illustrative retention business case. It compares a regularised logistic regression baseline with XGBoost and LightGBM, explains the models with SHAP values, and tests how sensitive the business case is to its assumptions. It was completed as a course capstone for GCI World 2026 and is a proof of concept, not a deployed system.
+
+## Data
+
+The data were two anonymised files supplied for the course, a client table and a usage-and-revenue record table, merged on customer identifier. The sample is roughly balanced (49.6% churn), so accuracy and F1 are not comparable with a typical population churn rate, and the business case reweights the test set to an assumed 20% churn rate. The data are not redistributed.
+
+## Method
+
+1. **Preparation.** Merge, missing-value checks and exploratory analysis of revenue, usage change, service friction, equipment age, tenure and account structure.
+2. **Feature engineering.** 123 variables (108 numeric, 15 categorical), including equipment lifecycle buckets, usage change relative to history, billing ratios and missingness indicators. Ethnicity was excluded by design.
+3. **Validation design.** Stratified 70 / 15 / 15 split with a fixed seed; preprocessing fitted on the training set only; hyperparameters and the decision threshold chosen on the validation set; the test set scored once.
+4. **Models.** LASSO logistic regression, XGBoost and LightGBM, with SHAP values for the boosted models and bootstrap intervals for test AUC.
+5. **Business case.** Targeting curve reweighted to 20% population churn, return on investment by targeting depth, a random-targeting baseline and one-way sensitivity analysis.
+
+## Main Findings
+
+| Measure | Result |
+|:--|:--|
+| Test ROC-AUC: LASSO / XGBoost / LightGBM | 0.653 / 0.696 / 0.697 |
+| XGBoost test ROC-AUC, 95% bootstrap interval | 0.687 to 0.704 |
+| XGBoost minus LightGBM, AUC difference | −0.0007 (95% interval −0.003 to +0.002) |
+| Churners captured by targeting the top 10% / 20% / 30% (reweighted to 20% churn) | 22.8% / 37.7% / 50.8% |
+| Strongest predictors (mean absolute SHAP) | Equipment age, usage relative to history, tenure |
+| Illustrative year-1 net benefit, top 20% targeted | $672K (random targeting: −$394K) |
+
+Churners did not show more service friction than retained customers. Churn rose once equipment was about 300 days old, peaked at 12 to 18 months of tenure, and was lower among customers with an account spending limit (41% versus 51%). Customers using data services or calling customer care churned about 4 to 5 percentage points less. These are associations in a balanced sample, not causal effects.
+
+![Mean absolute SHAP values for the 20 strongest predictors (XGBoost, test set)](assets/projects/churn-shap.png){fig-alt="Horizontal bar chart of the 20 features with the largest mean absolute SHAP values"}
+
+![Share of churners captured and lift by targeting depth, test set reweighted to 20% churn](assets/projects/churn-capture.png){fig-alt="Line charts of lift and cumulative churn capture against the share of customers targeted"}
+
+## Business Case
+
+The case is illustrative. Its inputs are assumptions rather than estimates from the data: 20% population churn, $80 retention cost per contacted customer, 30% retention success and $300 acquisition cost. Under these inputs the profit curve peaks at about 21% targeting. The result is sensitive to the retention success rate (negative at 20%) and cost, so these would need to be measured in a controlled pilot before any decision.
+
+![One-way sensitivity of year-1 net benefit at 20% targeting](assets/projects/churn-sensitivity.png){fig-alt="Horizontal bar chart of net benefit under alternative assumptions"}
+
+## Limitations
+
+Predictive performance is moderate (AUC about 0.70). The sample is balanced, a single stratified split was used without cross-validation, and the business case depends on assumed inputs. Ethnicity is excluded, but mean predicted risk still differed by up to 6.7 percentage points between groups with at least 100 test customers, alongside differences in observed churn, so group-level monitoring would be needed before any use.
+
+## Reproducibility
+
+The notebook, summary outputs, deck and a pinned requirements file are in the repository. The data are not included, so the notebook can be re-run only with the original course files. Code is released under the MIT Licence, and text and figures under CC BY 4.0. [View the repository](https://github.com/Akonona-Samuel/telecom-churn-prediction).
+
+*AI assistance: Kimi k2.6 was used for business proposal structuring, code review and visualisation guidance, as disclosed in the deck. Claude (Anthropic) assisted with revising the notebook, slides and documentation for this portfolio version.*
