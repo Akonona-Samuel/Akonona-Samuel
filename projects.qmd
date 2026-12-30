@@ -27,3 +27,15 @@ Proof of concept that ranks 100,000 telecom customers by churn risk with logisti
 
 [Read more](churn-prediction.qmd) · [Slide deck (PDF)](assets/projects/Telecom_Churn_Retention_Deck.pdf) · [Code](https://github.com/Akonona-Samuel/telecom-churn-prediction)
 :::
+
+::: {.project-card}
+### [R for Health Data Analysis](https://akonona-samuel.github.io/r-for-health-data-analysis)
+
+[Open course · Saive Research Consult · 2026 · in development]{.meta}
+
+A free six-week self-study course that teaches R from the ground up with synthetic health data. Covers importing and cleaning data, the tidyverse, ggplot2, statistical inference and reproducible Quarto reports, with exercises, solutions and handouts. Every lesson is rendered by an automated build, so its code is tested on each update.
+
+[R]{.chip} [Tidyverse]{.chip} [Quarto]{.chip} [Teaching]{.chip} [Open education]{.chip}
+
+[Course site](https://akonona-samuel.github.io/r-for-health-data-analysis) · [Code and data](https://github.com/Akonona-Samuel/r-for-health-data-analysis)
+:::

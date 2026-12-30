@@ -48,6 +48,8 @@ toc: true
 5. **Week 5:** reproducible reports in R Markdown, plus AI-assisted coding with the gander package.
 6. **Week 6:** capstone presentations on real datasets and research questions.
 
+**Open course.** The material is being developed into a free six-week self-study course for beginners, [R for Health Data Analysis](https://akonona-samuel.github.io/r-for-health-data-analysis), with synthetic health datasets, worked examples, exercises with solutions and handouts. It is presented by Saive Research Consult and is in development. [Course site](https://akonona-samuel.github.io/r-for-health-data-analysis) · [Code and data](https://github.com/Akonona-Samuel/r-for-health-data-analysis)
+
 Five outstanding students presented capstone projects: Derrick Amoako, Beatrice Acheampong, Jennifer Mlay, Vanessa Naa Koowah Mensah and Oswald Nyamedor. Topics included dietary habits and nutritional status in an urban Ghanaian community, risk factors for hypertension among outpatients, haematological profile and lifestyle factors among university students, and physical activity, body composition and metabolic health.
 
 ::: {layout-ncol=2}
